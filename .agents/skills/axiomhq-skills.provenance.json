@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/axiomhq/skills",
-  "resolvedCommit": "0e98ebaeec76a70c8fda9a7737605800c2f1245d",
+  "resolvedCommit": "85b461616b70b208adda3a54bffb39465cdb9c29",
   "license": "MIT",
   "skills": {
     "axiom-alerting": {

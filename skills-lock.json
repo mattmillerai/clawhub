@@ -17,7 +17,7 @@
       "source": "axiomhq/skills",
       "sourceType": "github",
       "skillPath": "skills/building-dashboards/SKILL.md",
-      "computedHash": "331e80b2aa6d7a8a9d5ec69c50d5a843f125534ed01d93b9cc916a5a92ca9552"
+      "computedHash": "6d164951eef6f4baa209ec4f37d2c5b9c12784d2a1f29a96b53d85673a4f79ce"
     },
     "controlling-costs": {
       "source": "axiomhq/skills",
@@ -35,19 +35,19 @@
       "source": "openclaw/design-system",
       "sourceType": "github",
       "skillPath": "openclaw-design/SKILL.md",
-      "computedHash": "096be7d1e5e65e62b7de5b96e3897b6ac3a1f45686ee5599dfcbaeaeb607b4ec"
+      "computedHash": "4a9004e762b08f6c9fc836de7b4db26fc27e7b9a90342884047bbffa51c21732"
     },
     "openclaw-design-audit": {
       "source": "openclaw/design-system",
       "sourceType": "github",
       "skillPath": "openclaw-design-audit/SKILL.md",
-      "computedHash": "12fec90fd4aa1aa569de1beb5a3c85d06887a5e548704dbd094355edc0f52ad3"
+      "computedHash": "aff7655c532d67205301590f76d8655a42f36d14fbd1960d4e4b9b8149291aa3"
     },
     "openclaw-design-system": {
       "source": "openclaw/design-system",
       "sourceType": "github",
       "skillPath": "openclaw-design-system/SKILL.md",
-      "computedHash": "475604f08f37186237fa62605fbfe16ea04367af81f4c3a8c59bcb395ae70cca"
+      "computedHash": "59723b883419f5ce7da05adbab04fd5d6bf79700a5bb7d442479db91b15be55d"
     },
     "openclaw-marketing-pages": {
       "source": "openclaw/design-system",
